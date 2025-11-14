@@ -114,7 +114,6 @@ fn bench_merge(c: &mut Criterion) {
 fn bench_worst_case(c: &mut Criterion) {
     let mut group = c.benchmark_group("worst_case");
 
-    // Push sorted (worst case for some heaps)
     group.bench_function("push_sorted_ascending", |b| {
         b.iter(|| {
             let mut pq = PriorityQueue::new();

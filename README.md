@@ -79,7 +79,7 @@ A Priority Queue is an abstract data type where each element has a priority. Ele
 ### Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/priority-queue.git
+git clone https://github.com/EEFnik/04-priority-queue.git
 cd priority-queue
 ```
 
